@@ -5,6 +5,6 @@
     "discord_id": "857503732735672350"
   },
   "records": {
-    "CNAME": ["caxzy.netlify.app"]
+    "TXT": ["caxzy.netlify.app"]
   }
 }
